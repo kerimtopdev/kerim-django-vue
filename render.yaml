@@ -2,14 +2,12 @@ services:
   - type: web
     name: kerim-portfolio
     runtime: docker
-    plan: starter
+    plan: free
     branch: main
     dockerfilePath: ./Dockerfile
     healthCheckPath: /api/profiles/
-    disk:
-      name: portfolio-data
-      mountPath: /var/data
-      sizeGB: 1
     envVars:
       - key: DJANGO_SECRET_KEY
         generateValue: true
+      - key: DATABASE_URL
+        sync: false
