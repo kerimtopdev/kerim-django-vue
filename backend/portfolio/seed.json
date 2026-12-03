@@ -1,0 +1,160 @@
+{
+  "profile": {
+    "name": "Kerim Yalchin",
+    "title": "Senior Software Engineer",
+    "email": "",
+    "github": "",
+    "linkedin": "",
+    "summary": "Senior software engineer with 10+ years of experience delivering enterprise applications, backend services and cloud-based integrations. Strong expertise in Python, REST APIs, microservices, event-driven architecture, AWS, Azure and Terraform. Experienced in technical leadership, secure software development, CI/CD, automated testing, production reliability and mentoring engineers."
+  },
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "company": "",
+      "highlights": [
+        "Lead the design and implementation of enterprise applications using Python, Django, FastAPI and Node.js.",
+        "Design microservice-oriented REST APIs, asynchronous workflows and reliable third-party integrations with validation, retries and error recovery.",
+        "Implement secure authentication, role-based access control and reusable service-layer components.",
+        "Optimise PostgreSQL and MySQL data access and backend processing, improving application response performance by 25%.",
+        "Deploy applications on AWS and Azure, automate infrastructure with Terraform and support CI/CD through GitLab, GitHub and Jenkins.",
+        "Develop unit, integration and API tests and investigate production reliability using OpenTelemetry and Grafana."
+      ]
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Onward Homes",
+      "highlights": [
+        "Developed enterprise applications, REST APIs and operational reporting services using Python, JavaScript and SQL.",
+        "Built reusable data transformation modules and asynchronous workflows integrating internal systems and third-party APIs.",
+        "Improved data-processing efficiency by 25% through query optimisation and workflow improvements.",
+        "Supported secure access, automated testing, CI/CD, technical documentation and production troubleshooting.",
+        "Collaborated with stakeholders and engineers on technical planning, code reviews and application reliability."
+      ]
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Symphony",
+      "highlights": [
+        "Developed business applications and server-side logic using Python, PHP, JavaScript and SQL.",
+        "Integrated external services and data sources, automated recurring operational tasks and supported relational databases.",
+        "Improved a frequently used operational workflow by 20% through application and database optimisation.",
+        "Investigated API failures, database connectivity issues and production defects using structured debugging.",
+        "Supported access controls, input validation, regression testing and technical documentation."
+      ]
+    }
+  ],
+  "work": [
+    {
+      "title": "Enterprise APIs & services",
+      "description": "Designed maintainable service boundaries, REST APIs and secure access controls for business-critical operational systems.",
+      "tags": [
+        "Python",
+        "Django",
+        "FastAPI",
+        "Node.js"
+      ],
+      "impact": "Secure, reusable backend services"
+    },
+    {
+      "title": "Operational data processing",
+      "description": "Optimised queries, indexes and asynchronous workflows for transactional and reporting requirements.",
+      "tags": [
+        "PostgreSQL",
+        "MySQL",
+        "Redis",
+        "SQL"
+      ],
+      "impact": "25% better response performance"
+    },
+    {
+      "title": "Cloud & delivery automation",
+      "description": "Supported AWS and Azure deployments, repeatable infrastructure configuration, build validation and automated testing.",
+      "tags": [
+        "AWS",
+        "Azure",
+        "Terraform",
+        "CI/CD"
+      ],
+      "impact": "Repeatable environments and releases"
+    },
+    {
+      "title": "Systems integration & reliability",
+      "description": "Built data exchange workflows with third-party APIs, validation, recoverable failures and production observability.",
+      "tags": [
+        "REST APIs",
+        "Event-driven architecture",
+        "OpenTelemetry",
+        "Grafana"
+      ],
+      "impact": "Reliable operational workflows"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages & frameworks",
+      "items": [
+        "Python",
+        "SQL",
+        "JavaScript",
+        "PHP",
+        "Node.js",
+        "Django",
+        "Flask",
+        "FastAPI",
+        "React.js"
+      ]
+    },
+    {
+      "name": "Architecture & integration",
+      "items": [
+        "REST APIs",
+        "Microservices",
+        "Event-driven architecture",
+        "LLM APIs",
+        "Kafka",
+        "Authentication",
+        "RBAC"
+      ]
+    },
+    {
+      "name": "Data & storage",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "DynamoDB",
+        "MongoDB",
+        "Redis"
+      ]
+    },
+    {
+      "name": "Cloud & infrastructure",
+      "items": [
+        "AWS",
+        "Azure",
+        "Terraform",
+        "Docker",
+        "Kubernetes",
+        "Lambda",
+        "API Gateway",
+        "S3",
+        "RDS",
+        "ECS",
+        "Linux"
+      ]
+    },
+    {
+      "name": "Delivery & reliability",
+      "items": [
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Jenkins",
+        "CI/CD",
+        "Automated testing",
+        "OpenTelemetry",
+        "Grafana",
+        "CloudWatch"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+Kerim Yalchin
+Senior Software Engineer
+
+PROFESSIONAL SUMMARY
+Senior software developer with 10+ years of experience delivering enterprise applications, backend services and cloud-based integrations. Strong expertise in Python, REST APIs, microservices, event-driven architecture, AWS, Azure and Terraform, Experienced in technical leadership, secure software development, CI/CD, automated testing, production reliability and mentoring engineers across complex delivery environments.
+
+PROFESSIONAL EXPERIENCE
+
+Software Engineer
+- Lead the design and implementation of enterprise software capabilities using Python, Django, FastAPI and Node.js, supporting business-critical operational systems.
+- Translate architecture requirements and business objectives into maintainable technical designs and deliverable engineering tasks.
+- Design and develop cloud-based applications, backend services and RESTful APIs supporting complex enterprise workflows.
+- Establish reusable engineering patterns for API development, service boundaries, error handling and application configuration.
+- Develop microservice-oriented backend functionality to separate responsibilities and improve maintainability.
+- Apply event-driven architecture principles to asynchronous processing, integration workflows and inter-service communication.
+- Build backend services that exchange data reliably between internal applications and external systems.
+- Design integrations with third-party APIs and SaaS platforms, including authentication, validation and error recovery.
+- Develop REST APIs with consistent request validation, response structures, error handling and documentation.
+- Implement secure authentication and authorization controls to protect sensitive business information.
+- Apply role-based access control and secure API design principles across application functionality.
+- Develop data-processing services for operational records, inventory-related information and asset-management workflows.
+- Build workflows for tracking, validating and updating operational data across multiple systems.
+
+- Design relational data models using PostgreSQL and MySQL to support transactional and reporting requirements.
+- Develop database queries, indexes and data-access patterns to improve application performance.
+- Optimise backend processing and database operations, improving application response performance by 25%.
+- Build reusable Python modules and service-layer components to reduce duplicated business logic.
+- Develop asynchronous workflows for background processing and long-running operations.
+- Use Redis for caching and supporting application data-processing requirements.
+- Design application behaviour around predictable failure handling, retries and recoverable operations.
+- Deploy and maintain applications using AWS and Azure cloud services.
+- Work with cloud-hosted applications and infrastructure teams to improve availability, scalability and operational reliability.
+- Use Terraform to support infrastructure automation and repeatable environment configuration.
+- Contribute to CI/CD pipelines using GitLab, GitHub and Jenkins-based development workflows.
+- Automate build validation, testing and deployment processes to improve release consistency.
+- Apply secure coding practices throughout design, development, testing and deployment.
+- Review application dependencies, configuration and access controls as part of software assurance.
+- Develop automated unit, integration and API tests for backend services and business logic.
+- Support regression testing and deployment validation in collaboration with QA engineers.
+- Use OpenTelemetry and Grafana to investigate application behaviour, performance and reliability.
+
+Onward Homes
+Senior Software Engineer
+- Developed enterprise applications and backend functionality using Python, JavaScript and SQL.
+- Designed RESTful APIs supporting internal applications, reporting platforms and operational workflows.
+- Developed backend services for processing, validating and exchanging business data.
+- Integrated applications with internal systems and third-party APIs.
+- Built reusable Python modules for data transformation, validation and service integration.
+- Applied modular software design principles to improve maintainability and testability.
+- Developed asynchronous data-processing workflows for operational and reporting requirements.
+- Worked with PostgreSQL and MySQL to design relational schemas and optimise data access.
+- Built SQL queries and backend processing logic for large operational datasets.
+- Improved data-processing efficiency by 25% through query optimisation and workflow improvements.
+- Designed data exchange processes to improve consistency between integrated applications.
+- Developed application validation and error-handling mechanisms to reduce data inconsistencies.
+- Supported secure access to application functionality through authentication and authorisation controls.
+- Built automated tests for backend functionality, data-processing routines and API integrations.
+- Participated in code reviews and technical discussions to improve application quality.
+- Used Git for collaborative development and source control.
+- Supported CI/CD processes and repeatable application deployments.
+- Investigated production issues involving application services, database performance and system integrations.
+- Worked with development and infrastructure teams to improve application reliability.
+- Documented backend services, database structures and integration workflows.
+- Collaborated with business stakeholders to translate requirements into practical technical solutions.
+- Contributed to technical planning and identified dependencies affecting delivery.
+- Supported colleagues with application troubleshooting and development practices.
+
+Symphony
+Software Engineer
+- Developed and supported business applications using Python, PHP, JavaScript and SQL.
+- Built backend functionality and API integrations supporting operational systems.
+- Developed reusable application components and server-side business logic.
+- Integrated internal applications with external services and data sources.
+- Supported relational database operations, including SQL queries, data validation and troubleshooting.
+- Developed scripts to automate recurring support and operational processes.
+- Investigated application defects involving backend services, database connectivity and network communication.
+- Diagnosed API failures, invalid data and inconsistent application behaviour.
+- Applied structured debugging techniques to identify root causes of production incidents.
+- Improved a frequently used operational workflow by 20% through application and database optimisation.
+- Supported authentication and access-control functionality.
+- Implemented input validation and error handling to improve application reliability.
+- Participated in application testing, regression validation and production issues.
+- Worked with developers to resolve complex integration and production issues.
+- Used version control to manage application changes.
+- Created technical support documentation and troubleshooting procedures.
+- Collaborated with technical and non-technical stakeholders to clarify requirements and resolve problems.
+
+TECHNICAL SKILLS
+Python, SQL, JavaScript, Node.js, PHP, Flask, FastAPI, React.js, REST APIs, microservices, LLM APIs, PostgreSQL, MySQL, DynamoDB, MongoDB, Redis, Docker, Kubernetes, Kafka, Lambda, API Gateway,  AWS, S3, CloudWatch, RDS, ECS, Linux
