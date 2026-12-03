@@ -2,6 +2,26 @@
 
 Rebuild of the supplied GitFolio portfolio, preserving the original dark cyan/magenta design, professional content and resume download. Django REST Framework provides SQLite-backed CRUD. Vue 3 provides the public portfolio and a staff-only management interface.
 
+## Run with Docker
+
+On Windows, start Docker Desktop with Linux containers enabled. From the project root, verify Docker is available and start both services:
+
+```sh
+docker version
+docker compose up --build --wait
+```
+
+Compose waits for the Django API to respond after migrations. On first setup, load the sample content and create a staff login:
+
+```sh
+docker compose exec backend python manage.py seed_portfolio
+docker compose exec backend python manage.py createsuperuser
+```
+
+Open http://localhost:5173 and select **Manage** to sign in. Django admin is at http://localhost:8000/admin/.
+
+Use `docker compose logs -f` to view startup logs and `docker compose down` to stop the services. SQLite data persists in the `portfolio-data` volume. This setup is for local development.
+
 ## Run locally (Windows PowerShell)
 
 Extract this ZIP, open a terminal in the project folder, then:
